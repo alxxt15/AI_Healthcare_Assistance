@@ -1,0 +1,21 @@
+fever,cough,headache,fatigue,sore_throat,body_pain,nausea,vomiting,diarrhea,breathing_problem,disease
+1,1,1,1,1,1,0,0,0,0,Flu
+1,1,0,1,1,1,0,0,0,0,Flu
+1,1,1,1,0,1,0,0,0,0,Flu
+1,0,1,1,0,1,0,0,0,0,Flu
+1,1,0,1,1,0,0,0,0,0,Common Cold
+0,1,0,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,0,0,1,0,0,0,0,0,Common Cold
+0,0,1,1,0,0,0,0,0,0,Migraine
+0,0,1,1,0,1,1,0,0,0,Migraine
+0,0,1,0,0,0,0,0,0,0,Migraine
+0,0,1,1,0,0,1,0,0,0,Migraine
+0,0,0,1,0,0,1,1,1,0,Stomach Infection
+0,0,0,0,0,0,1,1,1,0,Stomach Infection
+0,0,0,1,0,0,1,0,1,0,Stomach Infection
+0,0,0,0,0,0,0,0,1,0,Stomach Infection
+1,0,0,1,0,1,0,0,0,1,Pneumonia
+1,1,0,1,0,1,0,0,0,1,Pneumonia
+1,1,1,1,0,1,0,0,0,1,Pneumonia
+1,0,0,1,0,0,0,0,0,1,Pneumonia
